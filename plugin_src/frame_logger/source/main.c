@@ -81,8 +81,8 @@ static void write_default_config(void)
 {
     FILE *f = fopen(CONFIG_PATH, "w");
     if (!f) return;
-    fputs("combo=L1+R1+L3+R3\n", f);
-    fputs("hold_ms=300\n", f);
+    fputs("combo=L3+R3\n", f);
+    fputs("hold_ms=500\n", f);
     fputs("text_start=● Идёт запись экрана\n", f);
     fputs("text_stop=■ Запись остановлена\n", f);
     fclose(f);
